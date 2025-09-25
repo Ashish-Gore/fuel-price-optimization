@@ -1,0 +1,66 @@
+PS C:\Users\ashis\Downloads\Indexnine Technologies Assignment> & C:/Users/ashis/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/ashis/Downloads/Indexnine Technologies Assignment/fuel_price_optimizer.py"
+Loading historical fuel price data...
+Data loaded: 730 records from 2023-01-01 00:00:00 to 2024-12-30 00:00:00
+
+Exploring data patterns...
+=== DATA EXPLORATION ===
+Dataset shape: (730, 14)
+
+Basic statistics:
+            price        cost        volume   total_profit
+count  730.000000  730.000000    730.000000     730.000000
+mean    96.505301   86.498178  13960.983562  139561.760219
+std      2.747598    1.575689    905.912360   32004.634692
+min     88.080000   83.340000  11397.000000   33760.240000
+25%     94.670000   85.302500  13326.250000  119413.085000
+50%     96.525000   86.255000  13882.000000  140302.800000
+75%     98.420000   87.610000  14538.750000  159564.135000
+max    104.890000   91.860000  16890.000000  254038.930000
+
+Building volume prediction model...
+
+=== BUILDING VOLUME PREDICTION MODEL ===
+Random Forest: R² = 0.3988, RMSE = 719.74
+Linear Regression: R² = 0.3183, RMSE = 766.39
+
+Feature Importance:
+                feature  importance
+7           day_of_week    0.376450
+6  price_vs_competitors    0.137696
+1                  cost    0.094799
+9           day_of_year    0.081341
+2           comp1_price    0.065722
+4           comp3_price    0.063391
+0                 price    0.059986
+3           comp2_price    0.057278
+5  avg_competitor_price    0.041203
+8                 month    0.022133
+
+Optimizing price for today's market conditions...
+
+=== PRICE OPTIMIZATION ===
+Today's cost: $85.77
+Competitor prices: $95.01, $95.70, $95.21
+Average competitor price: $95.31
+
+Optimal price: $100.31
+Expected volume: 14338 liters
+Expected total profit: $208419.89
+Profit per liter: $14.54
+
+Validating strategy on historical data...
+
+=== STRATEGY VALIDATION ===
+Historical average daily profit: $138323.23
+Optimized average daily profit: $133253.18
+Potential improvement: -3.7%
+
+==================================================
+FINAL PRICE RECOMMENDATION
+==================================================
+Recommended price: $100.31
+Expected daily profit: $208419.89
+Expected volume: 14338 liters
+Profit margin: $14.54 per liter
+Position vs competitors: $+5.00
+PS C:\Users\ashis\Downloads\Indexnine Technologies Assignment> 
